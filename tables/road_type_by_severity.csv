@@ -1,0 +1,7 @@
+Road_Type_Label,Collisions,Fatal %,Serious %,Slight %,Fatal + Serious %
+Dual carriageway,262950,1.77,12.04,86.19,13.81
+One-way street,36755,0.67,12.58,86.75,13.25
+Roundabout,119472,0.31,8.86,90.84,9.16
+Single carriageway,1332384,1.31,14.44,84.24,15.76
+Slip road,18647,0.76,8.98,90.27,9.73
+Unknown,10445,0.79,10.84,88.38,11.62

@@ -1,0 +1,30 @@
+{
+  "collision_rows": 1780653,
+  "columns": 35,
+  "first_year": 2005,
+  "last_year": 2015,
+  "duplicate_accident_index": 0,
+  "invalid_dates": 0,
+  "missing_time": 151,
+  "missing_time_percent": 0.00848003513317867,
+  "missing_core_fields": {
+    "Accident_Severity": 0,
+    "Weather_Conditions": 0,
+    "Light_Conditions": 0,
+    "Road_Surface_Conditions": 0,
+    "Road_Type": 0,
+    "Speed_limit": 0,
+    "Urban_or_Rural_Area": 0
+  },
+  "unknown_weather_code_9": 34118,
+  "weather_missing_code_minus1": 161,
+  "surface_missing_code_minus1": 2439,
+  "unusual_speed_codes_0_10_15": 36,
+  "fatal_count": 22998,
+  "serious_count": 242080,
+  "slight_count": 1515575,
+  "fatal_percent": 1.2915486622042587,
+  "serious_percent": 13.59501261615823,
+  "slight_percent": 85.11343872163751,
+  "fatal_serious_percent": 14.886561278362489
+}

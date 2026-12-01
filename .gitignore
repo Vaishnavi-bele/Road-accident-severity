@@ -1,0 +1,12 @@
+# Large datasets - keep locally
+/dataset/cleaned/collisions_cleaned.csv
+/dataset/Accidents0515.csv
+/dataset/Vehicles0515.csv
+/dataset/Casualties0515.csv
+
+# Python environment
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env

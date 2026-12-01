@@ -1,0 +1,7 @@
+Road_Surface,Collisions,Fatal %,Serious %,Slight %,Fatal + Serious %
+Dry,1226381,1.26,13.86,84.89,15.11
+Flood over 3cm,2584,2.09,13.62,84.29,15.71
+Frost/ice,35994,1.04,11.61,87.35,12.65
+Missing/out of range,2439,0.62,10.33,89.05,10.95
+Snow,11476,0.72,9.99,89.28,10.72
+Wet/damp,501779,1.41,13.2,85.4,14.6

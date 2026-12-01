@@ -1,0 +1,11 @@
+Weather,Collisions,Fatal %,Serious %,Slight %,Fatal + Serious %
+"Fine, high winds",23313,1.86,14.94,83.19,16.81
+"Fine, no high winds",1423144,1.34,14.0,84.67,15.33
+Fog or mist,9699,2.15,14.34,83.5,16.5
+Missing/out of range,161,1.86,8.07,90.06,9.94
+Other,39165,0.88,10.99,88.12,11.88
+"Raining, high winds",25855,1.38,13.36,85.26,14.74
+"Raining, no high winds",210489,1.05,12.13,86.82,13.18
+"Snowing, high winds",2309,0.65,11.82,87.53,12.47
+"Snowing, no high winds",12400,0.77,9.78,89.44,10.56
+Unknown,34118,0.89,9.43,89.68,10.32
